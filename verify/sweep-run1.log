@@ -1,0 +1,22 @@
+serving /home/hatch/workspace/defold/projects/crate-circuit/dist/html5/Crate Circuit on http://localhost:8930
+title: CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=
+unlocked: 12
+PASS L1 First Drain score=991/991 time=320/320 build=2313/2313 stars=3 mission=1
+PASS L2 Pool Tiles score=975/975 time=312/312 build=2133/2133 stars=3 mission=1
+PASS L3 Alarm Bell score=810/810 time=379/379 build=1333/1333 stars=3 mission=1
+PASS L4 Shallow End score=824/824 time=327/327 build=2323/2323 stars=3 mission=1
+PASS L5 Deep End Drop score=794/794 time=399/399 build=2313/2313 stars=3 mission=1
+PASS L6 Lane Lines score=811/811 time=473/473 build=3123/3123 stars=3 mission=1
+PASS L7 Cousin Rival score=834/834 time=523/523 build=2122/2122 stars=3 mission=1
+PASS L8 Refill Warning score=802/802 time=482/482 build=2123/2123 stars=3 mission=1
+FAIL L9 Workshop Rush score=0/775 time=733/514 build=1111/2321 stars=0 mission=0
+PASS L10 Family Final score=750/750 time=533/533 build=2123/2123 stars=3 mission=1
+FAIL L11 Last Bucket score=0/762 time=815/601 build=1111/2122 stars=0 mission=0
+PASS L12 Crate Circuit Cup score=739/739 time=601/601 build=2122/2122 stars=3 mission=1
+
+SWEEP 10/12 PASS, errors=47
+CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)
+CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)
+CONSOLE: %c %c  background: #ffce59 background: #649ff1 No slot configuration found. Is Headerlift configured for your domain?
+CONSOLE: Access to fetch at 'http://localhost:8930/%5Bobject%20Object%5D?npa=0' from origin 'http://imasdk.googleapis.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+CONSOLE: Failed to load resource: net::ERR_FAILED

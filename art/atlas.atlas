@@ -1,0 +1,102 @@
+images {
+  image: "/art/background.png"
+}
+images {
+  image: "/art/title.png"
+}
+images {
+  image: "/art/card.png"
+}
+images {
+  image: "/art/body1.png"
+}
+images {
+  image: "/art/body2.png"
+}
+images {
+  image: "/art/body3.png"
+}
+images {
+  image: "/art/rival_cart.png"
+}
+images {
+  image: "/art/wheel1.png"
+}
+images {
+  image: "/art/wheel2.png"
+}
+images {
+  image: "/art/wheel3.png"
+}
+images {
+  image: "/art/icon_w1.png"
+}
+images {
+  image: "/art/icon_w2.png"
+}
+images {
+  image: "/art/icon_w3.png"
+}
+images {
+  image: "/art/icon_b1.png"
+}
+images {
+  image: "/art/icon_b2.png"
+}
+images {
+  image: "/art/icon_b3.png"
+}
+images {
+  image: "/art/icon_br1.png"
+}
+images {
+  image: "/art/icon_br2.png"
+}
+images {
+  image: "/art/icon_br3.png"
+}
+images {
+  image: "/art/icon_s1.png"
+}
+images {
+  image: "/art/icon_s2.png"
+}
+images {
+  image: "/art/icon_s3.png"
+}
+images {
+  image: "/art/seg_straight.png"
+}
+images {
+  image: "/art/seg_hill.png"
+}
+images {
+  image: "/art/seg_slick.png"
+}
+images {
+  image: "/art/seg_turn.png"
+}
+images {
+  image: "/art/seg_ramp.png"
+}
+images {
+  image: "/art/star.png"
+}
+images {
+  image: "/art/lock.png"
+}
+images {
+  image: "/art/check.png"
+}
+images {
+  image: "/art/particle.png"
+}
+images {
+  image: "/art/clock.png"
+}
+images {
+  image: "/art/family.png"
+}
+images {
+  image: "/art/rival_family.png"
+}

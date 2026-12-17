@@ -1,0 +1,11 @@
+serving /home/hatch/workspace/defold/projects/crate-circuit/dist/html5/Crate Circuit on http://localhost:8930
+title: CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=
+unlocked: 12
+  bot on L1: CRATE|screen=play|level=1|phase=build|cost=40|budget=160|score=0|time=502|rival=398|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:on
+PASS L1 First Drain score=991/991 time=320/320 build=2313/2313 stars=3 mission=1
+  bot on L2: CRATE|screen=play|level=2|phase=build|cost=40|budget=150|score=0|time=492|rival=397|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:on
+PASS L2 Pool Tiles score=975/975 time=312/312 build=2133/2133 stars=3 mission=1
+  bot on L3: CRATE|screen=play|level=3|phase=build|cost=40|budget=140|score=0|time=602|rival=419|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:on
+PASS L3 Alarm Bell score=810/810 time=379/379 build=1333/1333 stars=3 mission=1
+  bot on L4: CRATE|screen=play|level=4|phase=build|cost=40|budget=130|score=0|time=574|rival=389|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=miss
+FAIL L4 Shallow End score=0/824 time=574/327 build=1111/2323 stars=0 mission=0

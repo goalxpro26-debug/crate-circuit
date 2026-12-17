@@ -1,0 +1,299 @@
+{
+  "passed": 50,
+  "total": 50,
+  "results": [
+    {
+      "name": "page loads, title state reported",
+      "ok": true,
+      "detail": "CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg="
+    },
+    {
+      "name": "canvas non-blank (title distinct colors)",
+      "ok": true,
+      "detail": "distinct=338"
+    },
+    {
+      "name": "level defs parsed (12 levels, L1 bot matches generator)",
+      "ok": true,
+      "detail": "defs=12 L1 bot=991 build=2313"
+    },
+    {
+      "name": "GD SDK present (window.gdsdk object)",
+      "ok": true,
+      "detail": "{\"gdsdk\":\"object\",\"gameId\":\"PLACEHOLDER\",\"gdDefoldOnEvent\":\"function\"}"
+    },
+    {
+      "name": "GD_OPTIONS gameId is PLACEHOLDER",
+      "ok": true,
+      "detail": "gameId=PLACEHOLDER"
+    },
+    {
+      "name": "GD_DEFOLD.onEvent present",
+      "ok": true,
+      "detail": "{\"gdsdk\":\"object\",\"gameId\":\"PLACEHOLDER\",\"gdDefoldOnEvent\":\"function\"}"
+    },
+    {
+      "name": "SDK_READY in console logs",
+      "ok": true,
+      "detail": "logs=log: noMinijuegosSDK false | log: %c %c %c GameDistribution.com HTML5 SDK | Version: 1.43.63 %c %c %c background: #9854d8 background: #6c2ca7 color: #fff; background: #450f78; background: #6c2ca7 background: #9854d8 background: #ffffff | log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: SDK_READY, data: Object, source: core}"
+    },
+    {
+      "name": "HOW TO opens overlay",
+      "ok": true,
+      "detail": "CRATE|screen=howto|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=howto:open"
+    },
+    {
+      "name": "GOT IT closes howto",
+      "ok": true,
+      "detail": "CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=howto:close"
+    },
+    {
+      "name": "PLAY starts L1 build (cost 40, budget 160, build 1111)",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=40|budget=160|score=0|time=502|rival=398|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=howto:close"
+    },
+    {
+      "name": "tap Bicycle Rims card fits it (cost 55)",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=55|budget=160|score=0|time=466|rival=398|spins=1|missionok=0|build=2111|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=fit:1:2"
+    },
+    {
+      "name": "tap Bamboo Frame card fits it (cost 85, cart body changes)",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=85|budget=160|score=969|time=376|rival=398|spins=0|missionok=1|build=2311|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=fit:2:3"
+    },
+    {
+      "name": "P pauses in play",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=85|budget=160|score=969|time=376|rival=398|spins=0|missionok=1|build=2311|stars=0|paused=1|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=miss"
+    },
+    {
+      "name": "P resumes in play",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=85|budget=160|score=969|time=376|rival=398|spins=0|missionok=1|build=2311|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=miss"
+    },
+    {
+      "name": "HUD sound button toggles mute",
+      "ok": true,
+      "detail": "muted 0 -> 1"
+    },
+    {
+      "name": "HUD sound button toggles mute back",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=85|budget=160|score=969|time=376|rival=398|spins=0|missionok=1|build=2311|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=miss"
+    },
+    {
+      "name": "M key toggles mute",
+      "ok": true,
+      "detail": "muted 0 -> 1 dbg=mute:toggle"
+    },
+    {
+      "name": "M key toggles mute back",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=85|budget=160|score=969|time=376|rival=398|spins=0|missionok=1|build=2311|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=mute:toggle"
+    },
+    {
+      "name": "R restarts level fresh (build 1111)",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=40|budget=160|score=0|time=502|rival=398|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=restart:play"
+    },
+    {
+      "name": "RACE starts the race",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=racing|cost=40|budget=160|score=0|time=502|rival=398|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=race:start"
+    },
+    {
+      "name": "cheapest build loses L1 with spin-out (time 502 vs rival 398)",
+      "ok": true,
+      "detail": "CRATE|screen=lose|level=1|phase=done|cost=40|budget=160|score=0|time=502|rival=398|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=race:lose"
+    },
+    {
+      "name": "TRY AGAIN returns to build, parts kept (1111)",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=40|budget=160|score=0|time=502|rival=398|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=race:lose"
+    },
+    {
+      "name": "A toggles autoplay bot on",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=115|budget=160|score=991|time=320|rival=398|spins=0|missionok=1|build=2313|stars=0|paused=0|muted=0|unlocked=1|endless=0|wave=0|fails=0|auto=1|dbg=bot:fit"
+    },
+    {
+      "name": "autoplay wins L1 exact bot score/time/build, mission, 3 stars",
+      "ok": true,
+      "detail": "CRATE|screen=win|level=1|phase=done|cost=115|budget=160|score=991|time=320|rival=398|spins=0|missionok=1|build=2313|stars=3|paused=0|muted=0|unlocked=2|endless=0|wave=0|fails=0|auto=0|dbg=race:win"
+    },
+    {
+      "name": "NEXT LEVEL starts L2",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=2|phase=build|cost=40|budget=150|score=0|time=492|rival=397|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=2|endless=0|wave=0|fails=0|auto=0|dbg=race:win"
+    },
+    {
+      "name": "HUD MENU returns to title, L2 unlocked in save",
+      "ok": true,
+      "detail": "CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|unlocked=2|endless=0|wave=0|fails=0|auto=0|dbg=race:win"
+    },
+    {
+      "name": "LEVELS opens level select",
+      "ok": true,
+      "detail": "CRATE|screen=levels|level=0|phase=levels|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|unlocked=2|endless=0|wave=0|fails=0|auto=0|dbg=race:win"
+    },
+    {
+      "name": "level select picks unlocked L2",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=2|phase=build|cost=40|budget=150|score=0|time=492|rival=397|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=2|endless=0|wave=0|fails=0|auto=0|dbg=race:win"
+    },
+    {
+      "name": "MENU from L2 back to title",
+      "ok": true,
+      "detail": "CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|unlocked=2|endless=0|wave=0|fails=0|auto=0|dbg=race:win"
+    },
+    {
+      "name": "U unlocks all 12 levels (QA aid)",
+      "ok": true,
+      "detail": "CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=unlock:all"
+    },
+    {
+      "name": "L12 starts (budget 90)",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=12|phase=build|cost=40|budget=90|score=0|time=815|rival=613|spins=2|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=unlock:all"
+    },
+    {
+      "name": "fitting all premium parts costs 160 (over L12 budget 90)",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=12|phase=build|cost=160|budget=90|score=882|time=417|rival=613|spins=0|missionok=1|build=3333|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=fit:4:3"
+    },
+    {
+      "name": "over-budget RACE refused, still in build phase",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=12|phase=build|cost=160|budget=90|score=882|time=417|rival=613|spins=0|missionok=1|build=3333|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=race:refuse"
+    },
+    {
+      "name": "R restarts L12 fresh after refusal",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=12|phase=build|cost=40|budget=90|score=0|time=815|rival=613|spins=2|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=restart:play"
+    },
+    {
+      "name": "MENU from L12 back to title",
+      "ok": true,
+      "detail": "CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=restart:play"
+    },
+    {
+      "name": "ENDLESS starts wave 1",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=40|budget=130|score=0|time=617|rival=479|spins=0|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=12|endless=1|wave=1|fails=0|auto=0|dbg=restart:play"
+    },
+    {
+      "name": "autoplay wins endless wave 1 exact score 800",
+      "ok": true,
+      "detail": "CRATE|screen=win|level=1|phase=done|cost=130|budget=130|score=800|time=429|rival=479|spins=0|missionok=1|build=2323|stars=3|paused=0|muted=0|unlocked=12|endless=1|wave=1|fails=0|auto=0|dbg=race:win"
+    },
+    {
+      "name": "NEXT WAVE starts endless wave 2",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=40|budget=125|score=0|time=741|rival=601|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=12|endless=1|wave=2|fails=0|auto=0|dbg=race:win"
+    },
+    {
+      "name": "MENU from endless back to title",
+      "ok": true,
+      "detail": "CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=race:win"
+    },
+    {
+      "name": "ENDLESS new run wave 1, fails reset",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=40|budget=130|score=0|time=617|rival=479|spins=0|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=12|endless=1|wave=1|fails=0|auto=0|dbg=race:win"
+    },
+    {
+      "name": "endless cheap build loses wave 1 (fails=1)",
+      "ok": true,
+      "detail": "CRATE|screen=lose|level=1|phase=done|cost=40|budget=130|score=0|time=617|rival=479|spins=0|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=12|endless=1|wave=1|fails=1|auto=0|dbg=race:lose"
+    },
+    {
+      "name": "NEXT WAVE after fail 1 starts wave 2",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=40|budget=125|score=0|time=741|rival=601|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=12|endless=1|wave=2|fails=1|auto=0|dbg=race:lose"
+    },
+    {
+      "name": "endless cheap build loses wave 2 (fails=2)",
+      "ok": true,
+      "detail": "CRATE|screen=lose|level=1|phase=done|cost=40|budget=125|score=0|time=741|rival=601|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=12|endless=1|wave=2|fails=2|auto=0|dbg=race:lose"
+    },
+    {
+      "name": "NEXT WAVE after fail 2 starts wave 3",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=40|budget=120|score=0|time=813|rival=598|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=12|endless=1|wave=3|fails=2|auto=0|dbg=race:lose"
+    },
+    {
+      "name": "endless cheap build loses wave 3 (fails=3)",
+      "ok": true,
+      "detail": "CRATE|screen=lose|level=1|phase=done|cost=40|budget=120|score=0|time=813|rival=598|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=12|endless=1|wave=3|fails=3|auto=0|dbg=race:lose"
+    },
+    {
+      "name": "NEW RUN restarts endless at wave 1, fails reset",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=40|budget=130|score=0|time=617|rival=479|spins=0|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=12|endless=1|wave=1|fails=0|auto=0|dbg=race:lose"
+    },
+    {
+      "name": "MENU from new run back to title",
+      "ok": true,
+      "detail": "CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=race:lose"
+    },
+    {
+      "name": "Enter on title starts play",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=12|phase=build|cost=40|budget=90|score=0|time=815|rival=613|spins=2|missionok=0|build=1111|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=submit:title"
+    },
+    {
+      "name": "final MENU back to title",
+      "ok": true,
+      "detail": "CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=submit:title"
+    },
+    {
+      "name": "no page/console errors beyond favicon + GD ad noise",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "errors": [],
+  "logs": [
+    "error: The Cross-Origin-Opener-Policy header has been ignored, because the URL's origin was untrustworthy. It was defined either in the final response or a redirect. Please deliver the response using the HTTPS protocol. You can also use the 'localhost' origin instead. See https://www.w3.org/TR/powerful-fea",
+    "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "log: gd-adflow, before adInvoke 0 ima false",
+    "log: gd-adflow, before idhb preroll video1",
+    "info: %cPrebid display: inline-block; color: #fff; background: #3b88c3; padding: 1px 4px; border-radius: 3px; INFO: Invoking pbjsidhb.addAdUnits [Array(4)]",
+    "info: %cPrebid display: inline-block; color: #fff; background: #3b88c3; padding: 1px 4px; border-radius: 3px; INFO: Invoking pbjsidhb.setConfig [Object]",
+    "log: %cPrebid display: inline-block; color: #fff; background: #3b88c3; padding: 1px 4px; border-radius: 3px; MESSAGE: Using custom price granularity",
+    "IGNORED-REQFAIL(ad): https://mug.criteo.com/sid?cpp=LYApRHxSbUtNUHEzUEk0aUZJVThCR2UydnZHSVRweSswQzErYTVtZjNoMmYvWis2WE1nUUNqTUVhb3NmOExCSjVHZnR2eEprN2o4aFJlY3RuSW56bk1KeXl1K2JOUGdVS",
+    "warning: [GPT] PubAdsService.disableInitialLoad is deprecated, use googletag.setConfig({disableInitialLoad: ...}) instead.\nhttps://goo.gle/gpt-message#170",
+    "warning: %c %c  background: #ffce59 background: #649ff1 [pbjs] bidderError pubmatic {readyState: 4, status: 0, statusText: , responseText: , response: }",
+    "IGNORED-REQFAIL(ad): https://hbopenbid.pubmatic.com/translator?source=prebid-client&gzip=1",
+    "log: gd-adflow, adapter-result-failure 0 ima 303",
+    "log: gd-adflow, before adInvoke 1 adsense false",
+    "log: gd-adflow, adapter-result-failure 1 adsense noAdPreloaded",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: AD_ERROR, data: Object, source: core}",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: SDK_GAME_START, data: Object, source: core}",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold after showAd {adType: preroll, args: Object}",
+    "info: showAd(AdType.Interstitial) resolved.",
+    "IGNORED-REQFAIL(ad): https://match.sharethrough.com/sync/v1?source_id=mKgSocXAVa8Wq7r1ivjrQDkr&source_user_id=IYv3tHPR8L460Ke0Jt7osifR_OA60fLiINkv4PbX&sasuid=1113297619034666031&gdp",
+    "error: Failed to load resource: net::ERR_EMPTY_RESPONSE",
+    "log: gd-adflow, before adInvoke 0 ima false",
+    "log: gd-adflow, before idhb preroll video1",
+    "warning: %c %c  background: #ffce59 background: #649ff1 [pbjs] bidderError appnexus {readyState: 4, status: 0, statusText: , responseText: , response: }",
+    "IGNORED-REQFAIL(ad): https://ib.adnxs.com/ut/v3/prebid",
+    "log: gd-adflow, adapter-result-failure 0 ima 303",
+    "log: gd-adflow, before adInvoke 1 adsense false",
+    "log: gd-adflow, adapter-result-failure 1 adsense timeout",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: AD_ERROR, data: Object, source: core}",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: SDK_GAME_START, data: Object, source: core}",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold after showAd {adType: preroll, args: Object}",
+    "info: showAd(AdType.Interstitial) resolved.",
+    "log: gd-adflow, before adInvoke 0 ima false",
+    "log: gd-adflow, before idhb preroll video1",
+    "log: gd-adflow, adapter-result-failure 0 ima 303",
+    "log: gd-adflow, before adInvoke 1 adsense false",
+    "log: gd-adflow, adapter-result-failure 1 adsense frequencyCapped",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: AD_ERROR, data: Object, source: core}",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: SDK_GAME_START, data: Object, source: core}",
+    "log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold after showAd {adType: preroll, args: Object}",
+    "info: showAd(AdType.Interstitial) resolved."
+  ]
+}
