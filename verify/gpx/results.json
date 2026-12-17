@@ -1,0 +1,325 @@
+{
+  "passed": 62,
+  "total": 62,
+  "results": [
+    {
+      "name": "page loads, title state reported",
+      "ok": true,
+      "detail": "CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|pmuted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg="
+    },
+    {
+      "name": "canvas non-blank (title distinct colors)",
+      "ok": true,
+      "detail": "distinct=340"
+    },
+    {
+      "name": "level defs parsed (12 levels, L1 bot matches generator)",
+      "ok": true,
+      "detail": "defs=12 L1 bot=991 build=2313"
+    },
+    {
+      "name": "GamePix SDK loads (window.GamePix object)",
+      "ok": true,
+      "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\",\"soundOff\":\"function\",\"soundOn\":\"function\",\"onSoundOff\":\"function\",\"onSoundOn\":\"function\"}"
+    },
+    {
+      "name": "GamePix lifecycle/ads/events API present",
+      "ok": true,
+      "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\",\"soundOff\":\"function\",\"soundOn\":\"function\",\"onSoundOff\":\"function\",\"onSoundOn\":\"function\"}"
+    },
+    {
+      "name": "soundOff/soundOn handlers declared (GamePix.soundOff + GamePix.on.*)",
+      "ok": true,
+      "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\",\"soundOff\":\"function\",\"soundOn\":\"function\",\"onSoundOff\":\"function\",\"onSoundOn\":\"function\"}"
+    },
+    {
+      "name": "GamePix loaded() reported from Lua at title",
+      "ok": true,
+      "detail": "flag=1"
+    },
+    {
+      "name": "no GameDistribution residue in page (GD_OPTIONS/gdsdk absent)",
+      "ok": true,
+      "detail": "{\"gdOptions\":\"undefined\",\"gdsdk\":\"undefined\"}"
+    },
+    {
+      "name": "HOW TO opens overlay",
+      "ok": true,
+      "detail": "CRATE|screen=howto|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|pmuted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=howto:open"
+    },
+    {
+      "name": "GOT IT closes howto",
+      "ok": true,
+      "detail": "CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|pmuted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=howto:close"
+    },
+    {
+      "name": "PLAY starts L1 build (cost 40, budget 160, build 1111)",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=40|budget=160|score=0|time=502|rival=398|spins=1|missionok=0|build=1111|stars=0|paused=1|muted=0|pmuted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=howto:close"
+    },
+    {
+      "name": "pre-roll interstitial pauses then resumes",
+      "ok": true,
+      "detail": "sawPause=true unpaused=true"
+    },
+    {
+      "name": "GamePix gameStart() reported from Lua on level start",
+      "ok": true,
+      "detail": "flag=1"
+    },
+    {
+      "name": "tap Bicycle Rims card fits it (cost 55)",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=55|budget=160|score=0|time=466|rival=398|spins=1|missionok=0|build=2111|stars=0|paused=0|muted=0|pmuted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=fit:1:2"
+    },
+    {
+      "name": "tap Bamboo Frame card fits it (cost 85, cart body changes)",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=85|budget=160|score=969|time=376|rival=398|spins=0|missionok=1|build=2311|stars=0|paused=0|muted=0|pmuted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=fit:2:3"
+    },
+    {
+      "name": "P pauses in play",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=85|budget=160|score=969|time=376|rival=398|spins=0|missionok=1|build=2311|stars=0|paused=1|muted=0|pmuted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=miss"
+    },
+    {
+      "name": "P resumes in play",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=85|budget=160|score=969|time=376|rival=398|spins=0|missionok=1|build=2311|stars=0|paused=0|muted=0|pmuted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=miss"
+    },
+    {
+      "name": "HUD sound button toggles mute",
+      "ok": true,
+      "detail": "muted 0 -> 1"
+    },
+    {
+      "name": "HUD sound button toggles mute back",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=85|budget=160|score=969|time=376|rival=398|spins=0|missionok=1|build=2311|stars=0|paused=0|muted=0|pmuted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=miss"
+    },
+    {
+      "name": "M key toggles mute",
+      "ok": true,
+      "detail": "muted 0 -> 1 dbg=mute:toggle"
+    },
+    {
+      "name": "M key toggles mute back",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=85|budget=160|score=969|time=376|rival=398|spins=0|missionok=1|build=2311|stars=0|paused=0|muted=0|pmuted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=mute:toggle"
+    },
+    {
+      "name": "R restarts level fresh (build 1111)",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=40|budget=160|score=0|time=502|rival=398|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=restart:play"
+    },
+    {
+      "name": "RACE starts the race",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=racing|cost=40|budget=160|score=0|time=502|rival=398|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=race:start"
+    },
+    {
+      "name": "cheapest build loses L1 with spin-out (time 502 vs rival 398)",
+      "ok": true,
+      "detail": "CRATE|screen=lose|level=1|phase=done|cost=40|budget=160|score=0|time=502|rival=398|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=race:lose"
+    },
+    {
+      "name": "TRY AGAIN returns to build, parts kept (1111)",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=40|budget=160|score=0|time=502|rival=398|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=race:lose"
+    },
+    {
+      "name": "A toggles autoplay bot on",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=40|budget=160|score=0|time=502|rival=398|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=1|endless=0|wave=0|fails=0|auto=1|dbg=bot:on"
+    },
+    {
+      "name": "autoplay wins L1 exact bot score/time/build, mission, 3 stars",
+      "ok": true,
+      "detail": "CRATE|screen=win|level=1|phase=done|cost=115|budget=160|score=991|time=320|rival=398|spins=0|missionok=1|build=2313|stars=3|paused=0|muted=0|pmuted=0|unlocked=2|endless=0|wave=0|fails=0|auto=0|dbg=race:win"
+    },
+    {
+      "name": "NEXT LEVEL starts L2",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=2|phase=build|cost=40|budget=150|score=0|time=492|rival=397|spins=1|missionok=0|build=1111|stars=0|paused=1|muted=0|pmuted=0|unlocked=2|endless=0|wave=0|fails=0|auto=0|dbg=race:win"
+    },
+    {
+      "name": "level-complete interstitial pauses then resumes",
+      "ok": true,
+      "detail": "sawPause=true unpaused=true"
+    },
+    {
+      "name": "HUD MENU returns to title, L2 unlocked in save",
+      "ok": true,
+      "detail": "CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|pmuted=0|unlocked=2|endless=0|wave=0|fails=0|auto=0|dbg=race:win"
+    },
+    {
+      "name": "LEVELS opens level select",
+      "ok": true,
+      "detail": "CRATE|screen=levels|level=0|phase=levels|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|pmuted=0|unlocked=2|endless=0|wave=0|fails=0|auto=0|dbg=race:win"
+    },
+    {
+      "name": "level select picks unlocked L2",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=2|phase=build|cost=40|budget=150|score=0|time=492|rival=397|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=2|endless=0|wave=0|fails=0|auto=0|dbg=race:win"
+    },
+    {
+      "name": "MENU from L2 back to title",
+      "ok": true,
+      "detail": "CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|pmuted=0|unlocked=2|endless=0|wave=0|fails=0|auto=0|dbg=race:win"
+    },
+    {
+      "name": "U unlocks all 12 levels (QA aid)",
+      "ok": true,
+      "detail": "CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=unlock:all"
+    },
+    {
+      "name": "L12 starts (budget 90)",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=12|phase=build|cost=40|budget=90|score=0|time=815|rival=613|spins=2|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=unlock:all"
+    },
+    {
+      "name": "fitting all premium parts costs 160 (over L12 budget 90)",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=12|phase=build|cost=160|budget=90|score=882|time=417|rival=613|spins=0|missionok=1|build=3333|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=fit:4:3"
+    },
+    {
+      "name": "over-budget RACE refused, still in build phase",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=12|phase=build|cost=160|budget=90|score=882|time=417|rival=613|spins=0|missionok=1|build=3333|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=race:refuse"
+    },
+    {
+      "name": "R restarts L12 fresh after refusal",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=12|phase=build|cost=40|budget=90|score=0|time=815|rival=613|spins=2|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=restart:play"
+    },
+    {
+      "name": "MENU from L12 back to title",
+      "ok": true,
+      "detail": "CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=restart:play"
+    },
+    {
+      "name": "ENDLESS starts wave 1",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=40|budget=130|score=0|time=617|rival=479|spins=0|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=1|wave=1|fails=0|auto=0|dbg=restart:play"
+    },
+    {
+      "name": "autoplay wins endless wave 1 exact score 800",
+      "ok": true,
+      "detail": "CRATE|screen=win|level=1|phase=done|cost=130|budget=130|score=800|time=429|rival=479|spins=0|missionok=1|build=2323|stars=3|paused=0|muted=0|pmuted=0|unlocked=12|endless=1|wave=1|fails=0|auto=0|dbg=race:win"
+    },
+    {
+      "name": "NEXT WAVE starts endless wave 2",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=40|budget=125|score=0|time=741|rival=601|spins=1|missionok=0|build=1111|stars=0|paused=1|muted=0|pmuted=0|unlocked=12|endless=1|wave=2|fails=0|auto=0|dbg=race:win"
+    },
+    {
+      "name": "endless NEXT WAVE interstitial pauses then resumes",
+      "ok": true,
+      "detail": "sawPause=true unpaused=true"
+    },
+    {
+      "name": "MENU from endless back to title",
+      "ok": true,
+      "detail": "CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=race:win"
+    },
+    {
+      "name": "ENDLESS new run wave 1, fails reset",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=40|budget=130|score=0|time=617|rival=479|spins=0|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=1|wave=1|fails=0|auto=0|dbg=race:win"
+    },
+    {
+      "name": "endless cheap build loses wave 1 (fails=1)",
+      "ok": true,
+      "detail": "CRATE|screen=lose|level=1|phase=done|cost=40|budget=130|score=0|time=617|rival=479|spins=0|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=1|wave=1|fails=1|auto=0|dbg=race:lose"
+    },
+    {
+      "name": "NEXT WAVE after fail 1 starts wave 2",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=40|budget=125|score=0|time=741|rival=601|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=1|wave=2|fails=1|auto=0|dbg=race:lose"
+    },
+    {
+      "name": "endless cheap build loses wave 2 (fails=2)",
+      "ok": true,
+      "detail": "CRATE|screen=lose|level=1|phase=done|cost=40|budget=125|score=0|time=741|rival=601|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=1|wave=2|fails=2|auto=0|dbg=race:lose"
+    },
+    {
+      "name": "NEXT WAVE after fail 2 starts wave 3",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=40|budget=120|score=0|time=813|rival=598|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=1|wave=3|fails=2|auto=0|dbg=race:lose"
+    },
+    {
+      "name": "endless cheap build loses wave 3 (fails=3)",
+      "ok": true,
+      "detail": "CRATE|screen=lose|level=1|phase=done|cost=40|budget=120|score=0|time=813|rival=598|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=1|wave=3|fails=3|auto=0|dbg=race:lose"
+    },
+    {
+      "name": "NEW RUN restarts endless at wave 1, fails reset",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=1|phase=build|cost=40|budget=130|score=0|time=617|rival=479|spins=0|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=1|wave=1|fails=0|auto=0|dbg=race:lose"
+    },
+    {
+      "name": "MENU from new run back to title",
+      "ok": true,
+      "detail": "CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=race:lose"
+    },
+    {
+      "name": "Enter on title starts play",
+      "ok": true,
+      "detail": "CRATE|screen=play|level=12|phase=build|cost=40|budget=90|score=0|time=815|rival=613|spins=2|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=submit:title"
+    },
+    {
+      "name": "final MENU back to title",
+      "ok": true,
+      "detail": "CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=submit:title"
+    },
+    {
+      "name": "soundOff handler mutes (pmuted=1, own mute unchanged)",
+      "ok": true,
+      "detail": "CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|pmuted=1|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=submit:title"
+    },
+    {
+      "name": "soundOn handler unmutes (pmuted=0, own mute unchanged)",
+      "ok": true,
+      "detail": "CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=0|dbg=submit:title"
+    },
+    {
+      "name": "no \"soundOff function not declared\" warning in logs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "save file present in IndexedDB persistent mount (crate-circuit)",
+      "ok": true,
+      "detail": "/data:21 stores=FILE_DATA FILE_DATA keys=[\"/data/.Defold\",\"/data/.crate-circuit\",\"/data/.crate-circuit/crate-circuit.save\"]"
+    },
+    {
+      "name": "save/load: muted + unlocked persist across reload",
+      "ok": true,
+      "detail": "screen=title muted 1 -> 1 unlocked 12 -> 12"
+    },
+    {
+      "name": "GamePix loaded() reported again after reload",
+      "ok": true,
+      "detail": "flag=1"
+    },
+    {
+      "name": "soundOff/soundOn still declared after reload",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no page/console errors (excluding favicon 404 + GamePix SDK noise",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "errors": [],
+  "logs": [
+    "log: Running...",
+    "log: %c    %c    Made with Defold    %c    %c    https://www.defold.com background: #fd6623; padding:5px 0; border: 5px; background: #272c31; color: #fafafa; padding:5px 0; background: #39a3e4; padding:5px 0; background: #ffffff; color: #000000; padding:5px 0;",
+    "log: ",
+    "log: Running...",
+    "log: ",
+    "log: %c    %c    Made with Defold    %c    %c    https://www.defold.com background: #fd6623; padding:5px 0; border: 5px; background: #272c31; color: #fafafa; padding:5px 0; background: #39a3e4; padding:5px 0; background: #ffffff; color: #000000; padding:5px 0;"
+  ]
+}

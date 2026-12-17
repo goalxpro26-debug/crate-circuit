@@ -1,0 +1,29 @@
+loading file:///home/hatch/workspace/defold/projects/crate-circuit/dist/html5/Crate%20Circuit/index.html
+title: CRATE|screen=title|level=0|phase=title|cost=0|budget=0|score=0|time=0|rival=0|spins=0|missionok=0|build=----|stars=0|paused=0|muted=0|pmuted=0|unlocked=1|endless=0|wave=0|fails=0|auto=0|dbg=
+unlocked: 12
+  bot on L1: CRATE|screen=play|level=1|phase=build|cost=115|budget=160|score=991|time=320|rival=398|spins=0|missionok=1|build=2313|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:fit
+PASS L1 First Drain score=991/991 time=320/320 build=2313/2313 stars=3 mission=1
+  bot on L2: CRATE|screen=play|level=2|phase=build|cost=40|budget=150|score=0|time=492|rival=397|spins=1|missionok=0|build=1111|stars=0|paused=1|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:on
+PASS L2 Pool Tiles score=975/975 time=312/312 build=2133/2133 stars=3 mission=1
+  bot on L3: CRATE|screen=play|level=3|phase=build|cost=40|budget=140|score=0|time=602|rival=419|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:on
+PASS L3 Alarm Bell score=810/810 time=379/379 build=1333/1333 stars=3 mission=1
+  bot on L4: CRATE|screen=play|level=4|phase=build|cost=40|budget=130|score=0|time=574|rival=389|spins=1|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:on
+PASS L4 Shallow End score=824/824 time=327/327 build=2323/2323 stars=3 mission=1
+  bot on L5: CRATE|screen=play|level=5|phase=build|cost=40|budget=125|score=0|time=602|rival=431|spins=1|missionok=0|build=1111|stars=0|paused=1|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:on
+PASS L5 Deep End Drop score=794/794 time=399/399 build=2313/2313 stars=3 mission=1
+  bot on L6: CRATE|screen=play|level=6|phase=build|cost=40|budget=120|score=0|time=715|rival=521|spins=2|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:on
+PASS L6 Lane Lines score=811/811 time=473/473 build=3123/3123 stars=3 mission=1
+  bot on L7: CRATE|screen=play|level=7|phase=build|cost=40|budget=115|score=0|time=715|rival=545|spins=2|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:on
+PASS L7 Cousin Rival score=834/834 time=523/523 build=2122/2122 stars=3 mission=1
+  bot on L8: CRATE|screen=play|level=8|phase=build|cost=100|budget=110|score=802|time=482|rival=518|spins=0|missionok=1|build=2123|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:fit
+PASS L8 Refill Warning score=802/802 time=482/482 build=2123/2123 stars=3 mission=1
+  bot on L9: CRATE|screen=play|level=9|phase=build|cost=100|budget=105|score=775|time=514|rival=544|spins=0|missionok=1|build=2321|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:fit
+PASS L9 Workshop Rush score=775/775 time=514/514 build=2321/2321 stars=3 mission=1
+  bot on L10: CRATE|screen=play|level=10|phase=build|cost=40|budget=100|score=0|time=797|rival=558|spins=2|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:on
+PASS L10 Family Final score=750/750 time=533/533 build=2123/2123 stars=3 mission=1
+  bot on L11: CRATE|screen=play|level=11|phase=build|cost=85|budget=95|score=762|time=601|rival=617|spins=0|missionok=1|build=2122|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:fit
+PASS L11 Last Bucket score=762/762 time=601/601 build=2122/2122 stars=3 mission=1
+  bot on L12: CRATE|screen=play|level=12|phase=build|cost=40|budget=90|score=0|time=815|rival=613|spins=2|missionok=0|build=1111|stars=0|paused=0|muted=0|pmuted=0|unlocked=12|endless=0|wave=0|fails=0|auto=1|dbg=bot:on
+PASS L12 Crate Circuit Cup score=739/739 time=601/601 build=2122/2122 stars=3 mission=1
+
+SWEEP 12/12 PASS, errors=0
